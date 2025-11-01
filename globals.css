@@ -1,0 +1,20 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+@import url("https://fonts.googleapis.com/css?family=Inter:var(--text-sm-medium-font-weight),var(--package-name-style-font-weight),var(--package-description-font-weight),600,var(--text-lg-medium-font-weight),var(--text-md-normal-font-weight),var(--package-price-font-weight),var(--text-sm-normal-font-weight),var(--text-xl-semibold-font-weight),var(--display-xs-semibold-font-weight),var(--display-md-semibold-font-weight),var(--display-lg-semibold-font-weight),500,400|Poppins:600");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  width: 100%;
+  height: 100vh;
+}
+/* a blue color as a generic focus style */
+button:focus-visible {
+  outline: 2px solid #4a90e2 !important;
+  outline: -webkit-focus-ring-color auto 5px !important;
+}
+a {
+  text-decoration: none;
+}
